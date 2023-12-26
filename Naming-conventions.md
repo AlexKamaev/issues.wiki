@@ -1,7 +1,7 @@
 # Naming Conventions
-### Class Names
+### Casing
 
-:ballot_box_with_check: use PascalCasing for class names and method names.
+:ballot_box_with_check: use `PascalCasing` for names of classes, methods, enumerations, public fields, public properties, namespaces:.
 ```C#
 public class ClientActivity {
     public void ClearStatistics () {
@@ -14,7 +14,7 @@ public class ClientActivity {
 ```
 
 ### Variable Names
-:ballot_box_with_check: use camelCasing for local variables and method arguments.
+:ballot_box_with_check: use `camelCasing` for names of local variables, parameters.
 ```C#
 public class UserLog {
     public void Add (LogEvent logEvent) {
@@ -45,10 +45,6 @@ public static const string ShippingType = "DropShip";
 // Avoid
 public static const string SHIPPINGTYPE = "DropShip";
 ```
-Personally I like to use capitalized constants names with words separated with `_`:
-```C#
-public static const string SHIPPING_TYPE = "DropShip";
-```
 
 ### Abbreviations
 :x: avoid using Abbreviations.
@@ -69,7 +65,7 @@ XmlDocument xmlDocument;
 FtpHelper ftpHelper;
 UriPart uriPart;
 ```
-:ballot_box_with_check: use PascalCasing for abbreviations 3 characters or more (2 chars are both uppercase).
+:ballot_box_with_check: use `PascalCasing` for abbreviations 3 characters or more (2 chars are both uppercase).
 ```C#
 HtmlHelper htmlHelper;
 FtpTransfer ftpTransfer;
@@ -79,9 +75,8 @@ UIControl uiControl;
 ### No Underscores
 :x: do not use Underscores in identifiers.
 
-Exception: you can prefix private static variables with an underscore.
+Discuss: private fields, static fields, etc
 
-Exception (personally from me, argueable): you can use underscores in capitalized constants names as `const int MAX_INTEGER_VALUE = 100`
 ```C#
 // Correct
 public DateTime clientAppointment;
@@ -90,9 +85,6 @@ public TimeSpan timeLeft;
 // Avoid
 public DateTime client_Appointment;
 public TimeSpan time_Left;
- 
-// Exception
-private DateTime _registrationDate;
 ```
 
 ### Type Names

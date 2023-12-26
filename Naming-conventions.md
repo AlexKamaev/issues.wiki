@@ -1,4 +1,4 @@
-## Methods, Enums, Public Fields, Public Properties, Namespaces.
+## Methods/Enums/Public Fields/Public Properties/Namespaces
 
 :ballot_box_with_check: use `PascalCasing` for names of classes, methods, enumerations, public fields, public properties, namespaces:.
 ```C#
@@ -12,7 +12,7 @@ public class ClientActivity {
 }
 ```
 
-### Variable Names
+## Local Variable/Parameters
 :ballot_box_with_check: use `camelCasing` for names of local variables, parameters.
 ```C#
 public class UserLog {
@@ -33,7 +33,7 @@ int iCounter;
 string strName;
 ```
 
-### Constants
+## Constants
 :x: do not use Screaming Caps for constants or readonly variables.
 ```C#
 // Correct
@@ -42,8 +42,11 @@ public static const string ShippingType = "DropShip";
 // Avoid
 public static const string SHIPPINGTYPE = "DropShip";
 ```
+
 Variables and fields that can be made const should always be made `const`.
+
 If `const` isn’t possible, `readonly` can be a suitable alternative.
+
 Prefer named constants to magic numbers.
 
 ### Abbreviations

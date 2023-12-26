@@ -35,8 +35,6 @@ string strName;
 ```
 
 ### Constants
-Need to discuss. The original document stands for:
-
 :x: do not use Screaming Caps for constants or readonly variables.
 ```C#
 // Correct
@@ -45,6 +43,9 @@ public static const string ShippingType = "DropShip";
 // Avoid
 public static const string SHIPPINGTYPE = "DropShip";
 ```
+Variables and fields that can be made const should always be made `const`.
+If `const` isn’t possible, `readonly` can be a suitable alternative.
+Prefer named constants to magic numbers.
 
 ### Abbreviations
 :x: avoid using Abbreviations.

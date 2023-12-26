@@ -1,4 +1,4 @@
-### Casing
+## Methods, Enums, Public Fields, Public Properties, Namespaces.
 
 :ballot_box_with_check: use `PascalCasing` for names of classes, methods, enumerations, public fields, public properties, namespaces:.
 ```C#
